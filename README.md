@@ -35,9 +35,11 @@ Publish the website in the given URL.
 
 
 ## SERVER SIDE PROCESSING:
+<img width="942" height="317" alt="Screenshot 2026-12-03 104938" src="https://github.com/user-attachments/assets/20be1c2e-810b-4a3f-a458-7008344ae57b" />
 
 
 ## HOMEPAGE:
+<img width="1045" height="517" alt="Screenshot 2026-12-03 105011" src="https://github.com/user-attachments/assets/074d7a6d-bf0b-4ea1-9b00-95ea2cc9504c" />
 
 
 ## RESULT:
