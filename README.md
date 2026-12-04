@@ -38,7 +38,7 @@ The program is developed using Python and Django. It accepts the radius and heig
 
 TSA = 2πr(h + r)
 
-**Python Code – views.py**
+**views.py**
 
 ### ```
 ### from django.shortcuts import render
