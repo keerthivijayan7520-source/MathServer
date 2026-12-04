@@ -32,7 +32,29 @@ Create a HTML file to implement form based input and output.
 Publish the website in the given URL.
 
 ## PROGRAM :
+The program is developed using Python and Django. It accepts the radius and height of a cylinder from the user and calculates its Total Surface Area.
 
+**Formula:**
+
+TSA = 2πr(h + r)
+
+**Python Code – views.py**
+
+### ```
+### from django.shortcuts import render
+
+### def home(request):
+###     result = None
+
+###     if request.method == "POST":
+###         r = float(request.POST['radius'])
+###         h = float(request.POST['height'])
+
+###         result = 2 * 3.14 * r * h + 2 * 3.14 * r * r
+
+###     return render(request, 'mathapp/math.html',
+###                   {'result': result})
+### ```
 
 ## SERVER SIDE PROCESSING:
 <img width="942" height="317" alt="Screenshot 2026-12-03 104938" src="https://github.com/user-attachments/assets/20be1c2e-810b-4a3f-a458-7008344ae57b" />
